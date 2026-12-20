@@ -1,0 +1,6 @@
+---
+description: Standing rule: record VM installs in environment/
+alwaysApply: true
+---
+
+When you install or configure persistent software on this VM (apt, pip, npm, fonts, TeX, Pandoc, Manim, Remotion, MCP, etc.), you **must** in the same task update `environment/` per `environment/RULE.md`: add or update a dated script under `environment/scripts/`, a manifest under `environment/manifests/` with versions and verification commands, and any config copies under `environment/configs/`. Read `environment/README.md` for restore procedure. Do not install durable tooling without updating the manifest.
